@@ -36,7 +36,7 @@ I build reliable **Python/FastAPI** backends and REST APIs, and I am adding **ap
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-**AI & Evaluation**
+**AI & Evaluation — currently building**
 
 RAG · pgvector · hybrid retrieval · structured outputs · LLM evaluation · prompt engineering · agent workflows · GitHub Copilot · Claude Code
 
