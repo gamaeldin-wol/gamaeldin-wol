@@ -51,10 +51,10 @@ Three small, public demos extending the backend and testing foundation above int
 - **PR Sentinel** — AI pull-request reviewer: TypeScript, GitHub Actions, structured LLM outputs, severity and confidence scoring, and an evaluation harness.  
   Status: v0.1 scaffold; local review, tests, and replay evaluation working.  
   Repository: [gamaeldin-wol/pr-sentinel](https://github.com/gamaeldin-wol/pr-sentinel)
-- **PolicyLens** — citation-enforced document Q&A: Next.js and TypeScript, PostgreSQL with pgvector, hybrid retrieval, refusal behavior, and a 30-question answer-quality evaluation set.  
-  Status: planned.
 - **TriagePilot** — incident triage copilot: Python and FastAPI, structured outputs, RAG over runbooks, human-approval gates, an audit trail, and a 40-incident evaluation set.  
-  Status: planned.
+  Status: next — planned.
+- **PolicyLens** — citation-enforced document Q&A: Next.js and TypeScript, PostgreSQL with pgvector, hybrid retrieval, refusal behavior, and a 30-question answer-quality evaluation set.  
+  Status: optional — planned; citation and refusal ideas may be folded into TriagePilot.
 
 ## What I Am Looking For
 
