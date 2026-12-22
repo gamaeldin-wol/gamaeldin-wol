@@ -2,48 +2,51 @@
 
 **Software Engineer** | Burnsville, Minnesota
 
-I build reliable Python and FastAPI backends and REST APIs, with a focus on testing, maintainability, and clear documentation. I am currently extending that foundation into applied AI: retrieval-augmented generation, structured LLM outputs, agentic workflows, and evaluation.
-
-## About
-
-- Software Engineer with 3+ years of experience building Python/FastAPI backends and REST APIs, plus Java development.
-- Strong foundation in unit and integration testing, API validation, and regression prevention.
-- Experienced with SQL, AWS, Git, CI/CD, and Agile/Scrum delivery.
-- Currently building applied AI systems: RAG with citations, structured LLM outputs, LLM evaluation, and guarded agent workflows.
-- Experienced with AI-assisted development using GitHub Copilot and Claude Code, with a focus on reviewing generated code for correctness, security, and maintainability.
-- Based in Burnsville, Minnesota. Open to remote and Minneapolis–St. Paul software engineering roles.
+Software Engineer with 3+ years of full-time experience developing and maintaining Python/FastAPI backend applications and REST APIs. Experienced in implementing software changes, unit and integration testing, troubleshooting, and technical documentation within Agile/Scrum teams. Additional experience includes Java, SQL, AWS, Git, and CI/CD.
 
 ## Technical Skills
 
-- **Backend:** Python, FastAPI, REST APIs, Java, SQL, object-oriented programming
-- **Testing and Quality:** Unit testing, integration testing, automated testing, API testing, regression prevention
-- **Cloud and Delivery:** AWS, Git, CI/CD, GitHub Actions, Agile/Scrum, code review, technical documentation
-- **Applied AI (in progress):** RAG with citations, structured LLM outputs, LLM evaluation, agent workflows
-- **AI-Assisted Development:** GitHub Copilot, Claude Code
+- **Backend & Languages:** Python, FastAPI, REST APIs, Java, SQL, object-oriented programming (OOP)
+- **Software Testing & Quality:** Unit testing, integration testing, automated testing, API testing, regression prevention
+- **Troubleshooting:** Debugging, root-cause analysis
+- **Cloud & Delivery:** Amazon Web Services (AWS), Git, CI/CD, Agile/Scrum, code review, technical documentation
+- **AI-Assisted Development:** GitHub Copilot, Claude Code, AI-generated code review
 
-## Experience
+## Professional Experience
 
 ### Software Engineer — Thomson Reuters
 
 *May 2022 – November 2025*
 
-- Developed and maintained Python/FastAPI backend applications and RESTful APIs, delivering changes aligned with product requirements.
-- Built and maintained unit and integration tests for backend applications and APIs, validating expected behavior and helping prevent regressions.
-- Investigated application issues, diagnosed root causes, and implemented fixes and enhancements for development and operations teams.
-- Collaborated with product, support, and engineering teams to clarify requirements, estimate work, review code, and deliver in Agile/Scrum sprints.
-- Created and maintained documentation for software components and troubleshooting procedures.
-- Used GitHub Copilot and Claude Code during implementation and debugging; reviewed generated code for correctness, security, and maintainability; wrote checkpointed prompts that stop before design decisions and rejected generated defaults that failed a written engineering standard.
+- Developed and maintained Python/FastAPI backend applications and REST APIs, implementing new functionality and modifying existing software to meet agreed requirements.
+- Developed and executed unit and integration tests for backend applications and REST APIs to validate requirements and help prevent regressions.
+- Investigated application issues, diagnosed root causes, and implemented fixes and enhancements to support development and operations teams.
+- Participated in Agile/Scrum planning, requirements clarification, work estimation, and code reviews with product, support, and engineering teams.
+- Created and maintained technical documentation for software components and troubleshooting procedures to support ongoing application maintenance.
+- Used GitHub Copilot and Claude Code for implementation and debugging; reviewed generated code for correctness, security, and maintainability.
 
 ### Software Engineer Intern — Maverick Software Consulting
 
 *March 2021 – May 2022*
 
-- Supported Thomson Reuters client software development and testing while completing a bachelor's degree.
-- Contributed to Java development, unit testing, troubleshooting, and collaborative Agile workflows.
+- Contributed to Java software development, unit testing, and troubleshooting for Thomson Reuters client software.
+- Collaborated with developers in an Agile environment to support software development and testing activities.
+
+## Education
+
+**Bachelor of Science in Computer Information Technology**  
+Minnesota State University, Mankato | August 2016 – May 2022
+
+## Additional Experience
+
+**Student Worker — Minnesota State University, Mankato**  
+*August 2017 – December 2020*
+
+- Provided customer service, administrative assistance, and operational support across the Student Activities Office and Maverick Bullpen.
 
 ## AI Demos
 
-I am building three small, public, deployable demos. Each demo is a first vertical slice of a larger project, not a tutorial clone. Each will ship with a small golden set, measured results, and a short architecture note.
+Three small, public demos extending the backend and testing foundation above into applied AI. Each demo is a first vertical slice of a larger project, not a tutorial clone.
 
 - **PR Sentinel** — AI pull-request reviewer: TypeScript, GitHub Actions, structured LLM outputs, severity and confidence scoring, and an evaluation harness.  
   Status: v0.1 scaffold; local review, tests, and replay evaluation working.  
